@@ -1,6 +1,6 @@
 // WRAPPER CLASSES & TYPE CASTING (Practice Codes)
 
-WRAPPER CLASSES
+// WRAPPER CLASSES
 1. Primitive → Wrapper (Boxing)
 public class Wrapper1 {
    public static void main(String[] args) {
