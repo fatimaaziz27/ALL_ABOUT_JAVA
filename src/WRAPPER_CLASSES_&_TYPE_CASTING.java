@@ -63,7 +63,6 @@ class Animal {
        System.out.println("Animal sound");
    }
 }
-
 class Dog extends Animal {
    void bark() {
        System.out.println("Dog barking");
