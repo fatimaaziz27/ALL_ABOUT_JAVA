@@ -73,7 +73,6 @@ public class Casting3 {
    public static void main(String[] args) {
        Animal a = new Dog(); // upcasting
        a.sound();
-
        Dog d = (Dog) a; // downcasting
        d.bark();
    }
