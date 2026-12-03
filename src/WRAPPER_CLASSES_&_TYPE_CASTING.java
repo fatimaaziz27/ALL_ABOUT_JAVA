@@ -5,7 +5,6 @@
 public class Wrapper1 {
    public static void main(String[] args) {
        int x = 10;
-
        Integer obj = Integer.valueOf(x); // boxing
        System.out.println(obj);
    }
