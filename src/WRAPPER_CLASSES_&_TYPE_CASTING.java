@@ -63,7 +63,7 @@ public class Casting2 {
    }
 }
 
-7. Object Type Casting (Upcasting & Downcasting)
+// 7. Object Type Casting (Upcasting & Downcasting)
 class Animal {
    void sound() {
        System.out.println("Animal sound");
