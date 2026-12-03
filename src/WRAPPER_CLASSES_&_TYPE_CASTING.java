@@ -31,7 +31,7 @@ public class Wrapper3 {
    }
 }
 
-4. Wrapper Methods
+// 4. Wrapper Methods
 public class Wrapper4 {
    public static void main(String[] args) {
        int max = Integer.max(10, 20);
