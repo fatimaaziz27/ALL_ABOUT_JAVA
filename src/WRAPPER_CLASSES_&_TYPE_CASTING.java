@@ -14,7 +14,6 @@ public class Wrapper1 {
 public class Wrapper2 {
    public static void main(String[] args) {
        Integer obj = 20;
-
        int x = obj; // unboxing
        System.out.println(x);
    }
