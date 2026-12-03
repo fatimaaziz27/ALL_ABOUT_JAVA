@@ -43,7 +43,7 @@ public class Wrapper4 {
 }
 
 // TYPE CASTING
-5. Implicit Casting (Widening)
+// 5. Implicit Casting (Widening)
 public class Casting1 {
    public static void main(String[] args) {
        int x = 10;
