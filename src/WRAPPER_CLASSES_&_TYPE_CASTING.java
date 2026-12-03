@@ -21,7 +21,7 @@ public class Wrapper2 {
    }
 }
 
-3. Convert String to Integer
+// 3. Convert String to Integer
 public class Wrapper3 {
    public static void main(String[] args) {
        String str = "100";
