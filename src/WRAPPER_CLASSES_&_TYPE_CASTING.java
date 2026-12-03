@@ -33,7 +33,6 @@ public class Wrapper4 {
    public static void main(String[] args) {
        int max = Integer.max(10, 20);
        int min = Integer.min(5, 2);
-
        System.out.println("Max = " + max);
        System.out.println("Min = " + min);
    }
