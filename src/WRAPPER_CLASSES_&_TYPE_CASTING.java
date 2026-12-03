@@ -23,7 +23,6 @@ public class Wrapper2 {
 public class Wrapper3 {
    public static void main(String[] args) {
        String str = "100";
-
        int num = Integer.parseInt(str);
        System.out.println(num + 50);
    }
