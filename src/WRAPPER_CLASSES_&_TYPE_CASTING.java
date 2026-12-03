@@ -53,7 +53,6 @@ public class Casting2 {
    public static void main(String[] args) {
        double x = 9.8;
        int y = (int) x; // manual
-
        System.out.println(y);
    }
 }
