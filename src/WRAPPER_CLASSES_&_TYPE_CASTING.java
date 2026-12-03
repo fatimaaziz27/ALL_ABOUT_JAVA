@@ -44,7 +44,6 @@ public class Casting1 {
    public static void main(String[] args) {
        int x = 10;
        double y = x; // automatic
-
        System.out.println(y);
    }
 }
