@@ -53,7 +53,7 @@ public class Casting1 {
    }
 }
 
-6. Explicit Casting (Narrowing)
+// 6. Explicit Casting (Narrowing)
 public class Casting2 {
    public static void main(String[] args) {
        double x = 9.8;
