@@ -11,7 +11,7 @@ public class Wrapper1 {
    }
 }
 
-2. Wrapper → Primitive (Unboxing)
+// 2. Wrapper → Primitive (Unboxing)
 public class Wrapper2 {
    public static void main(String[] args) {
        Integer obj = 20;
